@@ -16,31 +16,24 @@ export default function Home() {
       <View className={styles.buttonWrapper} style={{ paddingBottom: insets.bottom }}>
         <Button
           title="Show Details"
-          className='bg-red-500'
+          className="bg-red-500"
           onPress={() => router.push({ pathname: '/details', params: { name: 'Dan' } })}
         />
-        <Link href={
-          {
+        <Link
+          href={{
             pathname: '/details',
-            params: { name: 'Dan' }
-          }
-        } asChild>
-          <Button
-            title="Show Details"
-            className='bg-red-500'
-          />
+            params: { name: 'Dan' },
+          }}
+          asChild>
+          <Button title="Show Details"  />
         </Link>
-         <Link href={
-          {
+        <Link
+          href={{
             pathname: '/details',
-            params: { name: 'Dan' }
-          }
-        } asChild>
-          <Button
-            title="Show Details"
-            style={{ paddingVertical: 10, backgroundColor:"red" }}
-          />
-          
+            params: { name: 'Dan' },
+          }}
+          asChild>
+          <Button title="Show Details" style={{ paddingVertical: 10, backgroundColor: 'red' }} />
         </Link>
       </View>
     </View>
