@@ -2,6 +2,7 @@ import React from 'react';
 import { Text, View } from 'react-native';
 
 import { EditScreenInfo } from './EditScreenInfo';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 type ScreenContentProps = {
   title: string;
@@ -11,12 +12,14 @@ type ScreenContentProps = {
 
 export const ScreenContent = ({ title, path, children }: ScreenContentProps) => {
   return (
-    <View className={styles.container}>
+    <SafeAreaView className='flex-1' style={{ flex:1 }}>
+      <View className={styles.container}>
       <Text className={styles.title}>{title}</Text>
       <View className={styles.separator} />
       <EditScreenInfo path={path} />
       {children}
     </View>
+    </SafeAreaView>
   );
 };
 
